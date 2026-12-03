@@ -80,3 +80,9 @@ temp/
 
 .DS_Store
 Thumbs.db
+
+# =========================
+# MLFLOW
+# =========================
+mlflow.db*
+mlartifacts/
