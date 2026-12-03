@@ -8,3 +8,4 @@ seaborn
 jupyter
 fastapi
 uvicorn
+mlflow>=3,<4
